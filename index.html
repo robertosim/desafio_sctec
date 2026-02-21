@@ -13,39 +13,40 @@
     <link href="style.css" rel="stylesheet">
 </head>
 <body class="bg-slate-900 text-slate-100 overflow-x-hidden">
-
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 glass transition-all duration-300" id="navbar">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <div class="flex-shrink-0 cursor-pointer" onclick="scrollToSection('home')">
-                    <span class="text-2xl font-bold gradient-text">Dev Roberto Simões</span>
-                </div>
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-8">
-                        <button onclick="scrollToSection('about')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Sobre</button>
-                        <button onclick="scrollToSection('skills')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Habilidades</button>
-                        <button onclick="scrollToSection('projects')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Projetos</button>
-                        <button onclick="scrollToSection('contact')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Contato</button>
+    <header>
+        <!-- Navigation -->
+        <nav class="fixed w-full z-50 glass transition-all duration-300" id="navbar">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16">
+                    <div class="flex-shrink-0 cursor-pointer" onclick="scrollToSection('home')">
+                        <span class="text-2xl font-bold gradient-text">Dev Roberto Simões</span>
+                    </div>
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-8">
+                            <button onclick="scrollToSection('about')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Sobre</button>
+                            <button onclick="scrollToSection('skills')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Habilidades</button>
+                            <button onclick="scrollToSection('projects')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Projetos</button>
+                            <button onclick="scrollToSection('contact')" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Contato</button>
+                        </div>
+                    </div>
+                    <div class="md:hidden">
+                        <button onclick="toggleMobileMenu()" class="text-gray-300 hover:text-white focus:outline-none">
+                            <i data-lucide="menu" class="w-6 h-6"></i>
+                        </button>
                     </div>
                 </div>
-                <div class="md:hidden">
-                    <button onclick="toggleMobileMenu()" class="text-gray-300 hover:text-white focus:outline-none">
-                        <i data-lucide="menu" class="w-6 h-6"></i>
-                    </button>
+            </div>
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="hidden md:hidden glass border-t border-gray-700">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                    <button onclick="scrollToSection('about')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Sobre</button>
+                    <button onclick="scrollToSection('skills')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Habilidades</button>
+                    <button onclick="scrollToSection('projects')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Projetos</button>
+                    <button onclick="scrollToSection('contact')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Contato</button>
                 </div>
             </div>
-        </div>
-        <!-- Mobile menu -->
-        <div id="mobile-menu" class="hidden md:hidden glass border-t border-gray-700">
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <button onclick="scrollToSection('about')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Sobre</button>
-                <button onclick="scrollToSection('skills')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Habilidades</button>
-                <button onclick="scrollToSection('projects')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Projetos</button>
-                <button onclick="scrollToSection('contact')" class="block w-full text-left hover:text-blue-400 px-3 py-2 rounded-md text-base font-medium">Contato</button>
-            </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
     <!-- Hero / About Section -->
     <section id="home" class="min-h-screen flex items-center justify-center relative pt-16 overflow-hidden">
